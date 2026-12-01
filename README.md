@@ -1,5 +1,3 @@
-hi this is my solar system sim :)
-
 # 2D Orbital Simulation
 
 A simple Python simulation of a planet (Earth by default) orbiting the Sun under Newtonian gravity. It uses a step-by-step numerical integrator and shows the result as an animated Plotly chart, with a Play/Pause button, the planet's position, and its orbit trail.

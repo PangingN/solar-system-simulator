@@ -1,4 +1,4 @@
-hi this is my solar system sim
+hi this is my solar system sim :)
 
 # 2D Orbital Simulation
 
